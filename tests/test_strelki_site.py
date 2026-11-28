@@ -11,7 +11,9 @@ sys.path.insert(0, str(ROOT / "src" / "v2"))
 
 import strelki_site as site  # noqa: E402
 
-SAT = "2026-11-21"
+# Съботата е последният файл в out/weekly, не закована дата: в съботния ход на „Weekly v2“
+# strelki.py пише новата събота и серията минава напред преди тестовете (падането от 28.11.2026).
+SAT = site.latest_saturday()
 
 
 def _o():
@@ -34,7 +36,7 @@ def test_page_shows_the_saturday_numbers_and_dates():
     o = _o()
     page = _page()
     assert f">{round(o['market']['level'])}<" in page and f">{round(o['history']['level'])}<" in page
-    assert "20.11.2026" in page and "19.05.2023" in page
+    assert site.dm(o["friday"]) in page and "19.05.2023" in page
     assert o["history"]["components"] in page
 
 
@@ -73,7 +75,8 @@ def test_main_writes_page_and_csv(tmp_path, monkeypatch):
 
 def test_refuses_series_from_another_week(tmp_path, monkeypatch):
     o = _o()
-    o["friday"] = "2026-11-27"
+    rows = site.read_series(site.WEEKLY / site.SERIES)
+    o["friday"] = rows[-2]["friday"]   # седмица преди края на серията
     wk = tmp_path / "weekly"
     wk.mkdir()
     (wk / f"{SAT}.json").write_text(json.dumps(o), encoding="utf-8")
