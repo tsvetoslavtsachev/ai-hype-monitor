@@ -210,7 +210,8 @@
   "2026-10-30",
   "2026-11-06",
   "2026-11-13",
-  "2026-11-20"
+  "2026-11-20",
+  "2026-11-27"
  ],
  "tickers": {
   "ASML": {
@@ -418,7 +419,8 @@
     16.5208,
     14.9708,
     15.9638,
-    13.6186
+    13.6186,
+    14.2565
    ]
   },
   "AMAT": {
@@ -626,7 +628,8 @@
     10.0391,
     8.5626,
     9.5349,
-    7.7883
+    7.7883,
+    8.2878
    ]
   },
   "LRCX": {
@@ -834,7 +837,8 @@
     11.4318,
     9.583,
     10.8012,
-    8.7621
+    8.7621,
+    9.2125
    ]
   },
   "KLAC": {
@@ -1042,7 +1046,8 @@
     14.184,
     12.4397,
     13.6819,
-    11.3959
+    11.3959,
+    12.6525
    ]
   },
   "ONTO": {
@@ -1250,7 +1255,8 @@
     8.831,
     7.5916,
     7.6196,
-    6.3675
+    6.3675,
+    6.6766
    ]
   },
   "NVDA": {
@@ -1458,7 +1464,8 @@
     16.2783,
     14.8464,
     12.954,
-    9.9854
+    9.9854,
+    11.9709
    ]
   },
   "AMD": {
@@ -1666,7 +1673,8 @@
     19.9509,
     16.2088,
     19.2778,
-    15.3191
+    15.3191,
+    15.3245
    ]
   },
   "AVGO": {
@@ -1874,7 +1882,8 @@
     17.4693,
     15.7341,
     18.5906,
-    16.3084
+    16.3084,
+    16.7332
    ]
   },
   "MRVL": {
@@ -2082,7 +2091,8 @@
     18.2241,
     13.102,
     14.5459,
-    11.3464
+    11.3464,
+    13.0408
    ]
   },
   "ARM": {
@@ -2290,7 +2300,8 @@
     42.5065,
     34.1954,
     37.311,
-    29.8049
+    29.8049,
+    33.5942
    ]
   },
   "QCOM": {
@@ -2498,7 +2509,8 @@
     3.9263,
     4.1046,
     4.2798,
-    3.7207
+    3.7207,
+    4.4485
    ]
   },
   "SNPS": {
@@ -2706,7 +2718,8 @@
     9.5164,
     9.1674,
     9.2639,
-    8.0625
+    8.0625,
+    8.5489
    ]
   },
   "CDNS": {
@@ -2914,7 +2927,8 @@
     14.6714,
     14.3147,
     14.453,
-    12.5992
+    12.5992,
+    13.5984
    ]
   },
   "MU": {
@@ -3122,7 +3136,8 @@
     7.5158,
     5.8615,
     6.6117,
-    5.0503
+    5.0503,
+    5.4958
    ]
   },
   "WDC": {
@@ -3330,7 +3345,8 @@
     9.463,
     6.818,
     7.6418,
-    6.749
+    6.749,
+    7.5503
    ]
   },
   "STX": {
@@ -3538,7 +3554,8 @@
     10.7233,
     7.6691,
     8.7887,
-    7.6028
+    7.6028,
+    8.4787
    ]
   },
   "ANET": {
@@ -3746,7 +3763,8 @@
     20.2044,
     18.1486,
     20.9634,
-    17.8107
+    17.8107,
+    18.5662
    ]
   },
   "CIEN": {
@@ -3954,7 +3972,8 @@
     7.5538,
     5.7325,
     6.6075,
-    5.5201
+    5.5201,
+    6.0432
    ]
   },
   "COHR": {
@@ -4162,7 +4181,8 @@
     5.7862,
     4.8027,
     5.4339,
-    4.6635
+    4.6635,
+    5.5744
    ]
   },
   "LITE": {
@@ -4370,7 +4390,8 @@
     25.0202,
     16.2077,
     17.954,
-    13.859
+    13.859,
+    15.4867
    ]
   },
   "FN": {
@@ -4578,7 +4599,8 @@
     2.5271,
     2.2743,
     2.2803,
-    1.9817
+    1.9817,
+    2.1385
    ]
   },
   "VRT": {
@@ -4786,7 +4808,8 @@
     6.8254,
     5.3682,
     5.9321,
-    4.8803
+    4.8803,
+    5.2463
    ]
   },
   "ETN": {
@@ -4994,7 +5017,8 @@
     4.7857,
     4.1508,
     4.2874,
-    3.7816
+    3.7816,
+    3.9589
    ]
   },
   "DELL": {
@@ -5202,7 +5226,8 @@
     1.796,
     1.3906,
     1.4584,
-    1.1768
+    1.1768,
+    1.3417
    ]
   },
   "SMCI": {
@@ -5410,7 +5435,8 @@
     0.5542,
     0.3512,
     0.3281,
-    0.2643
+    0.2643,
+    0.2901
    ]
   },
   "PWR": {
@@ -5618,7 +5644,8 @@
     2.5083,
     2.1857,
     2.4326,
-    2.2589
+    2.2589,
+    2.3461
    ]
   },
   "MSFT": {
@@ -5826,7 +5853,8 @@
     11.1874,
     11.3738,
     11.2296,
-    10.3859
+    10.3859,
+    10.5644
    ]
   },
   "GOOGL": {
@@ -6034,7 +6062,8 @@
     7.3028,
     7.4318,
     7.7186,
-    6.9231
+    6.9231,
+    7.1755
    ]
   },
   "AMZN": {
@@ -6242,7 +6271,8 @@
     3.259,
     3.516,
     3.6158,
-    3.3468
+    3.3468,
+    3.4458
    ]
   },
   "META": {
@@ -6450,7 +6480,8 @@
     6.5494,
     6.4979,
     6.8338,
-    5.9727
+    5.9727,
+    6.6982
    ]
   },
   "ORCL": {
@@ -6658,7 +6689,8 @@
     5.5048,
     4.891,
     5.2807,
-    4.2629
+    4.2629,
+    4.5131
    ]
   },
   "PLTR": {
@@ -6866,7 +6898,8 @@
     71.8651,
     53.014,
     55.5295,
-    47.431
+    47.431,
+    56.9112
    ]
   },
   "CRM": {
@@ -7074,7 +7107,8 @@
     4.2926,
     4.0019,
     4.0803,
-    3.3832
+    3.3832,
+    3.7127
    ]
   },
   "NOW": {
@@ -7282,7 +7316,8 @@
     7.0711,
     6.8592,
     6.8781,
-    5.8933
+    5.8933,
+    6.2424
    ]
   },
   "SNOW": {
@@ -7490,7 +7525,8 @@
     19.8697,
     17.9093,
     18.8908,
-    16.5421
+    16.5421,
+    17.9359
    ]
   },
   "AI": {
@@ -7698,16 +7734,17 @@
     null,
     null,
     null,
+    null,
     null
    ]
   }
  },
- "last_week": "2026-11-20",
+ "last_week": "2026-11-27",
  "last": {
   "ASML": {
-   "ps": 13.6186,
-   "price": 1266.22,
-   "price_date": "2026-11-20",
+   "ps": 14.2565,
+   "price": 1325.8199,
+   "price_date": "2026-11-27",
    "shares": 385417665,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2025-12-31",
@@ -7717,15 +7754,15 @@
    "ttm_method": "fy_only",
    "ttm_period_end": "2025-12-31",
    "revenue_unit": "EUR",
-   "fx_rate": 1.096972,
+   "fx_rate": 1.097213,
    "fx_file": "EURUSD",
-   "ttm_revenue_usd": 35835113415.6,
+   "ttm_revenue_usd": 35842986234.9,
    "split_adj": 1.0
   },
   "AMAT": {
-   "ps": 7.7883,
-   "price": 302.630005,
-   "price_date": "2026-11-20",
+   "ps": 8.2878,
+   "price": 322.040009,
+   "price_date": "2026-11-27",
    "shares": 793597443,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-07-26",
@@ -7738,9 +7775,9 @@
    "split_adj": 1.0
   },
   "LRCX": {
-   "ps": 8.7621,
-   "price": 183.270004,
-   "price_date": "2026-11-20",
+   "ps": 9.2125,
+   "price": 192.690002,
+   "price_date": "2026-11-27",
    "shares": 1249171000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-20",
@@ -7753,9 +7790,9 @@
    "split_adj": 1.0
   },
   "KLAC": {
-   "ps": 11.3959,
-   "price": 126.870003,
-   "price_date": "2026-11-20",
+   "ps": 12.6525,
+   "price": 140.860001,
+   "price_date": "2026-11-27",
    "shares": 1302962435,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-26",
@@ -7768,9 +7805,9 @@
    "split_adj": 1.0
   },
   "ONTO": {
-   "ps": 6.3675,
-   "price": 170.16,
-   "price_date": "2026-11-20",
+   "ps": 6.6766,
+   "price": 178.42,
+   "price_date": "2026-11-27",
    "shares": 49084327,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-30",
@@ -7783,9 +7820,9 @@
    "split_adj": 1.0
   },
   "NVDA": {
-   "ps": 9.9854,
-   "price": 125.529999,
-   "price_date": "2026-11-20",
+   "ps": 11.9709,
+   "price": 150.490005,
+   "price_date": "2026-11-27",
    "shares": 24100000000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-21",
@@ -7798,9 +7835,9 @@
    "split_adj": 1.0
   },
   "AMD": {
-   "ps": 15.3191,
-   "price": 424.390015,
-   "price_date": "2026-11-20",
+   "ps": 15.3245,
+   "price": 424.540009,
+   "price_date": "2026-11-27",
    "shares": 1640087251,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-28",
@@ -7813,9 +7850,9 @@
    "split_adj": 1.0
   },
   "AVGO": {
-   "ps": 16.3084,
-   "price": 304.410004,
-   "price_date": "2026-11-20",
+   "ps": 16.7332,
+   "price": 312.339996,
+   "price_date": "2026-11-27",
    "shares": 4773629865,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-28",
@@ -7828,9 +7865,9 @@
    "split_adj": 1.0
   },
   "MRVL": {
-   "ps": 11.3464,
-   "price": 122.279999,
-   "price_date": "2026-11-20",
+   "ps": 13.0408,
+   "price": 140.539993,
+   "price_date": "2026-11-27",
    "shares": 876900000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-21",
@@ -7843,9 +7880,9 @@
    "split_adj": 1.0
   },
   "ARM": {
-   "ps": 29.8049,
-   "price": 152.2,
-   "price_date": "2026-11-20",
+   "ps": 33.5942,
+   "price": 171.55,
+   "price_date": "2026-11-27",
    "shares": 1070000000,
    "shares_tag": "us-gaap:CommonStockSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -7858,9 +7895,9 @@
    "split_adj": 1.0
   },
   "QCOM": {
-   "ps": 3.7207,
-   "price": 149.940002,
-   "price_date": "2026-11-20",
+   "ps": 4.4485,
+   "price": 179.270004,
+   "price_date": "2026-11-27",
    "shares": 1070000000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-11-02",
@@ -7873,9 +7910,9 @@
    "split_adj": 1.0
   },
   "SNPS": {
-   "ps": 8.0625,
-   "price": 396.170013,
-   "price_date": "2026-11-20",
+   "ps": 8.5489,
+   "price": 420.070007,
+   "price_date": "2026-11-27",
    "shares": 191636646,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-24",
@@ -7888,9 +7925,9 @@
    "split_adj": 1.0
   },
   "CDNS": {
-   "ps": 12.5992,
-   "price": 281.579987,
-   "price_date": "2026-11-20",
+   "ps": 13.5984,
+   "price": 303.910004,
+   "price_date": "2026-11-27",
    "shares": 274379000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -7903,9 +7940,9 @@
    "split_adj": 1.0
   },
   "MU": {
-   "ps": 5.0503,
-   "price": 594.51001,
-   "price_date": "2026-11-20",
+   "ps": 5.4958,
+   "price": 646.950012,
+   "price_date": "2026-11-27",
    "shares": 1131423212,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-02",
@@ -7918,9 +7955,9 @@
    "split_adj": 1.0
   },
   "WDC": {
-   "ps": 6.749,
-   "price": 261.109985,
-   "price_date": "2026-11-20",
+   "ps": 7.5503,
+   "price": 292.109985,
+   "price_date": "2026-11-27",
    "shares": 374323269,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-15",
@@ -7933,9 +7970,9 @@
    "split_adj": 1.0
   },
   "STX": {
-   "ps": 7.6028,
-   "price": 457.01001,
-   "price_date": "2026-11-20",
+   "ps": 8.4787,
+   "price": 509.660004,
+   "price_date": "2026-11-27",
    "shares": 229561109,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-26",
@@ -7948,9 +7985,9 @@
    "split_adj": 1.0
   },
   "ANET": {
-   "ps": 17.8107,
-   "price": 167.619995,
-   "price_date": "2026-11-20",
+   "ps": 18.5662,
+   "price": 174.729996,
+   "price_date": "2026-11-27",
    "shares": 1263402335,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-29",
@@ -7963,9 +8000,9 @@
    "split_adj": 1.0
   },
   "CIEN": {
-   "ps": 5.5201,
-   "price": 234.369995,
-   "price_date": "2026-11-20",
+   "ps": 6.0432,
+   "price": 256.579987,
+   "price_date": "2026-11-27",
    "shares": 141808525,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-28",
@@ -7978,9 +8015,9 @@
    "split_adj": 1.0
   },
   "COHR": {
-   "ps": 4.6635,
-   "price": 187.220001,
-   "price_date": "2026-11-20",
+   "ps": 5.5744,
+   "price": 223.789993,
+   "price_date": "2026-11-27",
    "shares": 196958669,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-11-02",
@@ -7993,9 +8030,9 @@
    "split_adj": 1.0
   },
   "LITE": {
-   "ps": 13.859,
-   "price": 460.540009,
-   "price_date": "2026-11-20",
+   "ps": 15.4867,
+   "price": 514.630005,
+   "price_date": "2026-11-27",
    "shares": 90700000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-28",
@@ -8008,9 +8045,9 @@
    "split_adj": 1.0
   },
   "FN": {
-   "ps": 1.9817,
-   "price": 285.04,
-   "price_date": "2026-11-20",
+   "ps": 2.1385,
+   "price": 307.59,
+   "price_date": "2026-11-27",
    "shares": 35717516,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-23",
@@ -8023,9 +8060,9 @@
    "split_adj": 1.0
   },
   "VRT": {
-   "ps": 4.8803,
-   "price": 166.240005,
-   "price_date": "2026-11-20",
+   "ps": 5.2463,
+   "price": 178.710007,
+   "price_date": "2026-11-27",
    "shares": 385060421,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-26",
@@ -8038,9 +8075,9 @@
    "split_adj": 1.0
   },
   "ETN": {
-   "ps": 3.7816,
-   "price": 311.329987,
-   "price_date": "2026-11-20",
+   "ps": 3.9589,
+   "price": 325.920013,
+   "price_date": "2026-11-27",
    "shares": 388500000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -8053,9 +8090,9 @@
    "split_adj": 1.0
   },
   "DELL": {
-   "ps": 1.1768,
-   "price": 278.019989,
-   "price_date": "2026-11-20",
+   "ps": 1.3417,
+   "price": 316.959991,
+   "price_date": "2026-11-27",
    "shares": 640000000,
    "shares_tag": "us-gaap:CommonStockSharesOutstanding",
    "shares_period_end": "2026-07-31",
@@ -8068,9 +8105,9 @@
    "split_adj": 1.0
   },
   "SMCI": {
-   "ps": 0.2643,
-   "price": 21.65,
-   "price_date": "2026-11-20",
+   "ps": 0.2901,
+   "price": 23.76,
+   "price_date": "2026-11-27",
    "shares": 659227367,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-31",
@@ -8083,9 +8120,9 @@
    "split_adj": 1.0
   },
   "PWR": {
-   "ps": 2.2589,
-   "price": 559.030029,
-   "price_date": "2026-11-20",
+   "ps": 2.3461,
+   "price": 580.599976,
+   "price_date": "2026-11-27",
    "shares": 150677145,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-26",
@@ -8098,9 +8135,9 @@
    "split_adj": 1.0
   },
   "MSFT": {
-   "ps": 10.3859,
-   "price": 484.519989,
-   "price_date": "2026-11-20",
+   "ps": 10.5644,
+   "price": 492.850006,
+   "price_date": "2026-11-27",
    "shares": 7426194552,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-22",
@@ -8113,9 +8150,9 @@
    "split_adj": 1.0
   },
   "GOOGL": {
-   "ps": 6.9231,
-   "price": 265.290009,
-   "price_date": "2026-11-20",
+   "ps": 7.1755,
+   "price": 274.959991,
+   "price_date": "2026-11-27",
    "shares": 12294000000,
    "shares_tag": "us-gaap:CommonStockSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -8128,9 +8165,9 @@
    "split_adj": 1.0
   },
   "AMZN": {
-   "ps": 3.3468,
-   "price": 246.820007,
-   "price_date": "2026-11-20",
+   "ps": 3.4458,
+   "price": 254.119995,
+   "price_date": "2026-11-27",
    "shares": 10813138306,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-10-21",
@@ -8143,9 +8180,9 @@
    "split_adj": 1.0
   },
   "META": {
-   "ps": 5.9727,
-   "price": 560.840027,
-   "price_date": "2026-11-20",
+   "ps": 6.6982,
+   "price": 628.960022,
+   "price_date": "2026-11-27",
    "shares": 2573000000,
    "shares_tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -8158,9 +8195,9 @@
    "split_adj": 1.0
   },
   "ORCL": {
-   "ps": 4.2629,
-   "price": 101.190002,
-   "price_date": "2026-11-20",
+   "ps": 4.5131,
+   "price": 107.129997,
+   "price_date": "2026-11-27",
    "shares": 3023736000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-09-07",
@@ -8173,9 +8210,9 @@
    "split_adj": 1.0
   },
   "PLTR": {
-   "ps": 47.431,
-   "price": 143.490005,
-   "price_date": "2026-11-20",
+   "ps": 56.9112,
+   "price": 172.169998,
+   "price_date": "2026-11-27",
    "shares": 2409153000,
    "shares_tag": "us-gaap:CommonStockSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -8188,9 +8225,9 @@
    "split_adj": 1.0
   },
   "CRM": {
-   "ps": 3.3832,
-   "price": 180.619995,
-   "price_date": "2026-11-20",
+   "ps": 3.7127,
+   "price": 198.210007,
+   "price_date": "2026-11-27",
    "shares": 823000000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-20",
@@ -8203,9 +8240,9 @@
    "split_adj": 1.0
   },
   "NOW": {
-   "ps": 5.8933,
-   "price": 87.610001,
-   "price_date": "2026-11-20",
+   "ps": 6.2424,
+   "price": 92.800003,
+   "price_date": "2026-11-27",
    "shares": 1038000000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-09-30",
@@ -8218,9 +8255,9 @@
    "split_adj": 1.0
   },
   "SNOW": {
-   "ps": 16.5421,
-   "price": 254.82,
-   "price_date": "2026-11-20",
+   "ps": 17.9359,
+   "price": 276.29,
+   "price_date": "2026-11-27",
    "shares": 352800000,
    "shares_tag": "dei:EntityCommonStockSharesOutstanding",
    "shares_period_end": "2026-08-21",
@@ -8234,8 +8271,8 @@
   },
   "AI": {
    "ps": null,
-   "price": 9.13,
-   "price_date": "2026-11-20",
+   "price": 10.22,
+   "price_date": "2026-11-27",
    "shares": 3499992,
    "shares_tag": "us-gaap:CommonStockSharesOutstanding",
    "shares_period_end": "2021-04-30",
