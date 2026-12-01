@@ -34,8 +34,10 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "app" / "data" / "corpus" / "raw"
 UNIVERSE = ROOT / "config" / "universe.csv"
-# committed snapshot на SEC company_tickers.json (с дата в името)
-CIK_SNAPSHOT = ROOT / "tests" / "fixtures" / "company_tickers_2026-07-08.json"
+# committed snapshot на SEC company_tickers.json (с дата в името); важи най-новата.
+# Ново име, листнато след нея: python src/v2/cik_snapshot.py пише днешната (ПРОЛЕТР12).
+CIK_SNAPSHOTS = sorted((ROOT / "tests" / "fixtures").glob("company_tickers_????-??-??.json"))
+CIK_SNAPSHOT = CIK_SNAPSHOTS[-1] if CIK_SNAPSHOTS else ROOT / "tests" / "fixtures" / "company_tickers_<няма>.json"
 
 HEAD_CHARS = 6000  # прозорец за проверка на собствено име (мандат 0.5)
 
@@ -62,6 +64,9 @@ WRONG_TOKEN = {
 KNOWN_MISSING = {
     "ASML": "foreign filer (20-F/6-K); no 8-K item 2.02",
     "ARM": "foreign filer (20-F/6-K); no 8-K item 2.02",
+    # ПРОЛЕТР12: листнати през 2026; корпусът е от v1 и не е в седмичната верига
+    "SPCX": "listed 2026-06-12; v1 corpus not built for it",
+    "ANT": "listed 2026-11-19; v1 corpus not built for it",
 }
 
 

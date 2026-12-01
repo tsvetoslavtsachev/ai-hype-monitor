@@ -30,8 +30,10 @@ GOOGL,Alphabet Inc.,Hyperscalers,6,0.20,1652044,1
 AMZN,Amazon,Hyperscalers,6,0.20,1018724,1
 META,Meta Platforms,Hyperscalers,6,0.20,1326801,1
 ORCL,Oracle Corporation,Hyperscalers,6,0.20,1341439,1
+SPCX,Space Exploration Technologies,Hyperscalers,6,0.20,1181412,1
 PLTR,Palantir Technologies,AI Software,7,0.10,1321655,1
 CRM,Salesforce,AI Software,7,0.10,1108524,1
 NOW,ServiceNow,AI Software,7,0.10,1373715,1
 SNOW,Snowflake,AI Software,7,0.10,,1
 AI,C3.ai,AI Software,7,0.10,,1
+ANT,Anthropic,AI Models,8,0.00,2130357,1
