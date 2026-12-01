@@ -92,12 +92,15 @@ STOCKS = {
     "AMZN":  {"name": "Amazon",                "layer": "Hyperscalers"},
     "META":  {"name": "Meta Platforms",        "layer": "Hyperscalers"},
     "ORCL":  {"name": "Oracle",                "layer": "Hyperscalers"},
+    "SPCX":  {"name": "SpaceX",                "layer": "Hyperscalers"},  # ПРОЛЕТР12: листната на 12.06.2026
     # AI Software
     "PLTR":  {"name": "Palantir",              "layer": "AI Software"},
     "CRM":   {"name": "Salesforce",            "layer": "AI Software"},
     "NOW":   {"name": "ServiceNow",            "layer": "AI Software"},
     "SNOW":  {"name": "Snowflake",             "layer": "AI Software"},
     "AI":    {"name": "C3.ai",                 "layer": "AI Software"},
+    # AI Models (ПРОЛЕТР12)
+    "ANT":   {"name": "Anthropic",             "layer": "AI Models"},  # листната на 19.11.2026
 }
 
 # ── Четене от price-archive ───────────────────────────────────────────────

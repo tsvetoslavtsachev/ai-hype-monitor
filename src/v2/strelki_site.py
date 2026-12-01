@@ -35,7 +35,8 @@ LATEST = "latest.json"
 
 SEG_BG = {"AI Software": "AI софтуер", "Chip Design": "Дизайн на чипове", "Hyperscalers": "Хайпърскейлъри",
           "Infrastructure & Power": "Инфраструктура и енергия", "Memory & Storage": "Памет и съхранение",
-          "Networking & Optics": "Мрежи и оптика", "Semiconductor Equipment": "Оборудване за чипове"}
+          "Networking & Optics": "Мрежи и оптика", "Semiconductor Equipment": "Оборудване за чипове",
+          "AI Models": "Модели"}
 PART_BG = {"s1": ("Новите компании", "делът на проспектите за листване (S-1), в които пише „artificial intelligence“"),
            "capex": ("Парите", "капиталовите разходи на Microsoft, Alphabet, Amazon, Meta и Oracle към продажбите им"),
            "words": ("Думите", "делът на съобщенията за тримесечни резултати (8-K), в които пише „artificial intelligence“")}
