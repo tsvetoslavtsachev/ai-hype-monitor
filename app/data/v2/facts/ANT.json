@@ -1,0 +1,9 @@
+{
+  "cik": "2130357",
+  "entity_name": "Anthropic, PBC",
+  "facts": [],
+  "record_count": 0,
+  "schema": "bitemporal append-only; record={concept,xbrl_tag,period_start,period_end,value,unit,form,known_at,accn}",
+  "source": "SEC XBRL companyfacts (data.sec.gov)",
+  "ticker": "ANT"
+}
