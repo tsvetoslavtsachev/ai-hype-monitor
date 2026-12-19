@@ -1,6 +1,6 @@
 {
   "cik": "1341439",
-  "entity_name": "ORACLE CORP",
+  "entity_name": "Oracle Corporation",
   "facts": [
     {
       "accn": "0001193125-12-284007",
@@ -1477,6 +1477,17 @@
       "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
     },
     {
+      "accn": "0001193125-26-497485",
+      "concept": "capex",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2025-11-30",
+      "period_start": "2025-06-01",
+      "unit": "USD",
+      "value": 20535000000,
+      "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    {
       "accn": "0001193125-26-101045",
       "concept": "capex",
       "form": "10-Q",
@@ -1507,6 +1518,17 @@
       "period_start": "2026-06-01",
       "unit": "USD",
       "value": 28499000000,
+      "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "capex",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-06-01",
+      "unit": "USD",
+      "value": 59324000000,
       "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
     },
     {
@@ -3908,10 +3930,32 @@
       "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
     },
     {
+      "accn": "0001193125-26-497485",
+      "concept": "eps_diluted",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2025-11-30",
+      "period_start": "2025-06-01",
+      "unit": "USD/shares",
+      "value": 3.11,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
       "accn": "0001193125-25-315925",
       "concept": "eps_diluted",
       "form": "10-Q",
       "known_at": "2025-12-11",
+      "period_end": "2025-11-30",
+      "period_start": "2025-09-01",
+      "unit": "USD/shares",
+      "value": 2.1,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "eps_diluted",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
       "period_end": "2025-11-30",
       "period_start": "2025-09-01",
       "unit": "USD/shares",
@@ -3960,6 +4004,28 @@
       "period_start": "2026-06-01",
       "unit": "USD/shares",
       "value": 1.56,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "eps_diluted",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-06-01",
+      "unit": "USD/shares",
+      "value": 3.14,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "eps_diluted",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-09-01",
+      "unit": "USD/shares",
+      "value": 1.58,
       "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
     },
     {
@@ -6647,10 +6713,32 @@
       "xbrl_tag": "us-gaap:OperatingIncomeLoss"
     },
     {
+      "accn": "0001193125-26-497485",
+      "concept": "operating_income",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2025-11-30",
+      "period_start": "2025-06-01",
+      "unit": "USD",
+      "value": 9008000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
       "accn": "0001193125-25-315925",
       "concept": "operating_income",
       "form": "10-Q",
       "known_at": "2025-12-11",
+      "period_end": "2025-11-30",
+      "period_start": "2025-09-01",
+      "unit": "USD",
+      "value": 4731000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "operating_income",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
       "period_end": "2025-11-30",
       "period_start": "2025-09-01",
       "unit": "USD",
@@ -6699,6 +6787,28 @@
       "period_start": "2026-06-01",
       "unit": "USD",
       "value": 6728000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "operating_income",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-06-01",
+      "unit": "USD",
+      "value": 14158000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "operating_income",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-09-01",
+      "unit": "USD",
+      "value": 7430000000,
       "xbrl_tag": "us-gaap:OperatingIncomeLoss"
     },
     {
@@ -9562,10 +9672,32 @@
       "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
     },
     {
+      "accn": "0001193125-26-497485",
+      "concept": "revenue",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2025-11-30",
+      "period_start": "2025-06-01",
+      "unit": "USD",
+      "value": 30983000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
       "accn": "0001193125-25-315925",
       "concept": "revenue",
       "form": "10-Q",
       "known_at": "2025-12-11",
+      "period_end": "2025-11-30",
+      "period_start": "2025-09-01",
+      "unit": "USD",
+      "value": 16058000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "revenue",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
       "period_end": "2025-11-30",
       "period_start": "2025-09-01",
       "unit": "USD",
@@ -9625,6 +9757,28 @@
       "period_start": "2026-06-01",
       "unit": "USD",
       "value": 19345000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "revenue",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-06-01",
+      "unit": "USD",
+      "value": 41434000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "revenue",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-09-01",
+      "unit": "USD",
+      "value": 22089000000,
       "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
     },
     {
@@ -13148,6 +13302,17 @@
       "xbrl_tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding"
     },
     {
+      "accn": "0001193125-26-497485",
+      "concept": "shares",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2025-11-30",
+      "period_start": "2025-11-30",
+      "unit": "shares",
+      "value": 2922000000,
+      "xbrl_tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    {
       "accn": "0001193125-25-315925",
       "concept": "shares",
       "form": "10-Q",
@@ -13214,6 +13379,17 @@
       "xbrl_tag": "us-gaap:CommonStockSharesOutstanding"
     },
     {
+      "accn": "0001193125-26-497485",
+      "concept": "shares",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-05-31",
+      "period_start": "2026-05-31",
+      "unit": "shares",
+      "value": 2880000000,
+      "xbrl_tag": "us-gaap:CommonStockSharesOutstanding"
+    },
+    {
       "accn": "0001193125-26-277521",
       "concept": "shares",
       "form": "10-K",
@@ -13256,9 +13432,42 @@
       "unit": "shares",
       "value": 3023736000,
       "xbrl_tag": "dei:EntityCommonStockSharesOutstanding"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "shares",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-11-30",
+      "unit": "shares",
+      "value": 3139000000,
+      "xbrl_tag": "us-gaap:CommonStockSharesOutstanding"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "shares",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-11-30",
+      "period_start": "2026-11-30",
+      "unit": "shares",
+      "value": 3092000000,
+      "xbrl_tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding"
+    },
+    {
+      "accn": "0001193125-26-497485",
+      "concept": "shares",
+      "form": "10-Q",
+      "known_at": "2026-12-15",
+      "period_end": "2026-12-10",
+      "period_start": "2026-12-10",
+      "unit": "shares",
+      "value": 3139447000,
+      "xbrl_tag": "dei:EntityCommonStockSharesOutstanding"
     }
   ],
-  "record_count": 1205,
+  "record_count": 1224,
   "schema": "bitemporal append-only; record={concept,xbrl_tag,period_start,period_end,value,unit,form,known_at,accn}",
   "source": "SEC XBRL companyfacts (data.sec.gov)",
   "ticker": "ORCL"

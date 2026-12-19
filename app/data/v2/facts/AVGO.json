@@ -762,6 +762,17 @@
       "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "capex",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2024-11-03",
+      "period_start": "2023-10-30",
+      "unit": "USD",
+      "value": 548000000,
+      "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    {
       "accn": "0001730168-25-000021",
       "concept": "capex",
       "form": "10-Q",
@@ -839,6 +850,17 @@
       "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "capex",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2025-11-02",
+      "period_start": "2024-11-04",
+      "unit": "USD",
+      "value": 623000000,
+      "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    {
       "accn": "0001730168-26-000016",
       "concept": "capex",
       "form": "10-Q",
@@ -869,6 +891,17 @@
       "period_start": "2025-11-03",
       "unit": "USD",
       "value": 1013000000,
+      "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "capex",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-01",
+      "period_start": "2025-11-03",
+      "unit": "USD",
+      "value": 1958000000,
       "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
     },
     {
@@ -2313,6 +2346,17 @@
       "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "eps_diluted",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2024-11-03",
+      "period_start": "2023-10-30",
+      "unit": "USD/shares",
+      "value": 1.23,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
       "accn": "0001730168-25-000021",
       "concept": "eps_diluted",
       "form": "10-Q",
@@ -2434,6 +2478,17 @@
       "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "eps_diluted",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2025-11-02",
+      "period_start": "2024-11-04",
+      "unit": "USD/shares",
+      "value": 4.77,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
       "accn": "0001730168-26-000016",
       "concept": "eps_diluted",
       "form": "10-Q",
@@ -2486,6 +2541,17 @@
       "period_start": "2026-05-04",
       "unit": "USD/shares",
       "value": 2.68,
+      "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "eps_diluted",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-01",
+      "period_start": "2025-11-03",
+      "unit": "USD/shares",
+      "value": 9.31,
       "xbrl_tag": "us-gaap:EarningsPerShareDiluted"
     },
     {
@@ -3930,6 +3996,17 @@
       "xbrl_tag": "us-gaap:GrossProfit"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "gross_profit",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2024-11-03",
+      "period_start": "2023-10-30",
+      "unit": "USD",
+      "value": 32509000000,
+      "xbrl_tag": "us-gaap:GrossProfit"
+    },
+    {
       "accn": "0001730168-25-000021",
       "concept": "gross_profit",
       "form": "10-Q",
@@ -4051,6 +4128,17 @@
       "xbrl_tag": "us-gaap:GrossProfit"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "gross_profit",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2025-11-02",
+      "period_start": "2024-11-04",
+      "unit": "USD",
+      "value": 43294000000,
+      "xbrl_tag": "us-gaap:GrossProfit"
+    },
+    {
       "accn": "0001730168-26-000016",
       "concept": "gross_profit",
       "form": "10-Q",
@@ -4103,6 +4191,17 @@
       "period_start": "2026-05-04",
       "unit": "USD",
       "value": 20456000000,
+      "xbrl_tag": "us-gaap:GrossProfit"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "gross_profit",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-01",
+      "period_start": "2025-11-03",
+      "unit": "USD",
+      "value": 73013000000,
       "xbrl_tag": "us-gaap:GrossProfit"
     },
     {
@@ -5547,6 +5646,17 @@
       "xbrl_tag": "us-gaap:OperatingIncomeLoss"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "operating_income",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2024-11-03",
+      "period_start": "2023-10-30",
+      "unit": "USD",
+      "value": 13463000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
       "accn": "0001730168-25-000021",
       "concept": "operating_income",
       "form": "10-Q",
@@ -5668,6 +5778,17 @@
       "xbrl_tag": "us-gaap:OperatingIncomeLoss"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "operating_income",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2025-11-02",
+      "period_start": "2024-11-04",
+      "unit": "USD",
+      "value": 25484000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
       "accn": "0001730168-26-000016",
       "concept": "operating_income",
       "form": "10-Q",
@@ -5720,6 +5841,17 @@
       "period_start": "2026-05-04",
       "unit": "USD",
       "value": 15955000000,
+      "xbrl_tag": "us-gaap:OperatingIncomeLoss"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "operating_income",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-01",
+      "period_start": "2025-11-03",
+      "unit": "USD",
+      "value": 54742000000,
       "xbrl_tag": "us-gaap:OperatingIncomeLoss"
     },
     {
@@ -7208,6 +7340,17 @@
       "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "revenue",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2024-11-03",
+      "period_start": "2023-10-30",
+      "unit": "USD",
+      "value": 51574000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
       "accn": "0001730168-25-000021",
       "concept": "revenue",
       "form": "10-Q",
@@ -7329,6 +7472,17 @@
       "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "revenue",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2025-11-02",
+      "period_start": "2024-11-04",
+      "unit": "USD",
+      "value": 63887000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
       "accn": "0001730168-26-000016",
       "concept": "revenue",
       "form": "10-Q",
@@ -7381,6 +7535,17 @@
       "period_start": "2026-05-04",
       "unit": "USD",
       "value": 29591000000,
+      "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "revenue",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-01",
+      "period_start": "2025-11-03",
+      "unit": "USD",
+      "value": 106531000000,
       "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
     },
     {
@@ -9012,6 +9177,17 @@
       "xbrl_tag": "us-gaap:CommonStockSharesOutstanding"
     },
     {
+      "accn": "0001730168-26-000094",
+      "concept": "shares",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2025-11-02",
+      "period_start": "2025-11-02",
+      "unit": "shares",
+      "value": 4741000000,
+      "xbrl_tag": "us-gaap:CommonStockSharesOutstanding"
+    },
+    {
       "accn": "0001730168-25-000121",
       "concept": "shares",
       "form": "10-K",
@@ -9120,9 +9296,31 @@
       "unit": "shares",
       "value": 4773629865,
       "xbrl_tag": "dei:EntityCommonStockSharesOutstanding"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "shares",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-01",
+      "period_start": "2026-11-01",
+      "unit": "shares",
+      "value": 4784000000,
+      "xbrl_tag": "us-gaap:CommonStockSharesOutstanding"
+    },
+    {
+      "accn": "0001730168-26-000094",
+      "concept": "shares",
+      "form": "10-K",
+      "known_at": "2026-12-16",
+      "period_end": "2026-11-27",
+      "period_start": "2026-11-27",
+      "unit": "shares",
+      "value": 4783976303,
+      "xbrl_tag": "dei:EntityCommonStockSharesOutstanding"
     }
   ],
-  "record_count": 829,
+  "record_count": 847,
   "schema": "bitemporal append-only; record={concept,xbrl_tag,period_start,period_end,value,unit,form,known_at,accn}",
   "source": "SEC XBRL companyfacts (data.sec.gov)",
   "ticker": "AVGO"
