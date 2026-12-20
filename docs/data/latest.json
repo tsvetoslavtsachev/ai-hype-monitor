@@ -265,7 +265,7 @@
    "n_names": 5,
    "names": {
     "AMAT": 7.5011,
-    "ASML": 15.7715,
+    "ASML": 15.8593,
     "KLAC": 13.7268,
     "LRCX": 9.4271,
     "ONTO": 7.0489
@@ -390,7 +390,7 @@
   {
    "ticker": "ASML",
    "segment": "Semiconductor Equipment",
-   "ps": 15.7715,
+   "ps": 15.8593,
    "price": 1434.4301,
    "price_date": "2026-12-18",
    "shares": 385417665,
@@ -402,9 +402,9 @@
    "ttm_method": "fy_only",
    "ttm_period_end": "2025-12-31",
    "revenue_unit": "EUR",
-   "fx_rate": 1.073065,
+   "fx_rate": 1.067122,
    "fx_file": "EURUSD",
-   "ttm_revenue_usd": 35054136274.5,
+   "ttm_revenue_usd": 34859994510.6,
    "split_adj": 1.0
   },
   {
