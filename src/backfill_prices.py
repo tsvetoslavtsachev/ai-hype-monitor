@@ -231,6 +231,42 @@ def _fetch_yfinance_split(symbol: str, start: str, end: str) -> list[dict]:
         return []
 
 
+def fx_true_closes(daily, hourly, start: str, end: str) -> list[dict]:
+    """Истинските затваряния на двойка Yahoo =X (20.12.2026).
+
+    От 04.08.2010 дневната свещ на Yahoo за =X носи в Close цената от НАЧАЛОТО на деня, тоест
+    затварянето от предния ден; Open е верен. Затварянето е последната часова цена от лондонския
+    ден, а преди часовата история (около 730 дни) отварянето на следващата делнична свещ. Същото
+    правило като collectors/price/fx_close.py. hourly може да е празен: тогава последният ден отпада.
+    """
+    closes = {}
+    if hourly is not None and not hourly.empty:
+        h = hourly["Close"].dropna().sort_index()
+        for ts, price in h.items():
+            closes[ts.tz_convert("Europe/London").date()] = float(price)     # остава последният час
+    first_hourly = min(closes, default=date.max)
+    opens = [(ts.date(), float(o)) for ts, o in daily["Open"].dropna().items() if ts.weekday() < 5]
+    for (day, _), (_, next_open) in zip(opens, opens[1:]):
+        if day < first_hourly:
+            closes[day] = next_open
+    return [{"date": d.isoformat(), "close": round(closes[d], 6)} for d in sorted(closes)
+            if d.weekday() < 5 and start <= d.isoformat() <= end]
+
+
+def fetch_yfinance_fx(symbol: str, start: str, end: str) -> list[dict]:
+    """Резервата за курсовете. Не минава през fetch_yfinance: дневният Close на =X е с ден назад."""
+    try:
+        ticker = yf.Ticker(symbol)
+        daily = ticker.history(start=start, auto_adjust=False)     # без end: трябва и следващото отваряне
+        if daily.empty:
+            print(f"  [WARN] {symbol} — празен резултат от yfinance")
+            return []
+        return fx_true_closes(daily, ticker.history(period="730d", interval="1h", auto_adjust=False), start, end)
+    except Exception as e:
+        print(f"  [ERROR] {symbol}: {e}")
+        return []
+
+
 # ── Главна функция ────────────────────────────────────────────────────────
 
 def main():
@@ -313,7 +349,7 @@ def main():
         records = read_archive_series(archive_root, series_id, args.start, args.end)
         if not records:
             print("archive miss → yfinance...", end=" ", flush=True)
-            records = fetch_yfinance(yf_symbol, args.start, args.end)
+            records = fetch_yfinance_fx(yf_symbol, args.start, args.end)
         if records:
             result["fx"][name] = records
             print(f"OK ({len(records)} дни)")
