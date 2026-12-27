@@ -180,3 +180,14 @@ def test_old_one_pager_is_not_overwritten(tmp_path, monkeypatch):
     (tmp_path / "2026-11-21.md").unlink()
     s.main()
     assert (tmp_path / "2026-11-21.md").read_text(encoding="utf-8").startswith(s.MD_HEAD)
+
+
+@pytest.mark.parametrize("last_price, end", [
+    ("2026-12-18", "2026-12-18"),
+    ("2026-12-24", "2026-12-25"),    # празничен петък: седмицата е пълна в четвъртък
+    ("2026-12-31", "2027-01-01"),
+    ("2026-12-23", "2026-12-23"),    # недовършена седмица не влиза
+    ("2026-12-17", "2026-12-17"),    # обикновен четвъртък не затваря седмицата
+])
+def test_last_week_end(last_price, end):
+    assert m.last_week_end(last_price) == end

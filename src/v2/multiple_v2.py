@@ -23,6 +23,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import borsa  # noqa: E402  (дословно копие на data-core/datacore/borsa.py)
 import facts_store as fs  # noqa: E402
 from series_util import expanding_robust_z  # noqa: E402
 
@@ -144,6 +145,14 @@ def fridays(start: str, end: str):
         cur += timedelta(days=7)
 
 
+def last_week_end(last_price: str) -> str:
+    """Краят на решетката: петъкът на седмицата, ако последната цена е от последния борсов ден за нея
+    (при празничен петък това е четвъртъкът); иначе самата последна цена."""
+    d = date.fromisoformat(last_price)
+    fri = d + timedelta(days=(4 - d.weekday()) % 7)
+    return fri.isoformat() if borsa.fits_friday(last_price, fri) else last_price
+
+
 def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     universe = load_universe()
@@ -153,7 +162,7 @@ def main():
 
     rows = []
     weeks, per_ticker, last_detail = [], {t: [] for t in universe}, {}
-    for d in fridays(WEEK_START, last_price):
+    for d in fridays(WEEK_START, last_week_end(last_price)):
         ps_vals = []
         weeks.append(d)
         for t in universe:
