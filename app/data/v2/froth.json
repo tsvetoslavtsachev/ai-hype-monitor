@@ -4,12 +4,12 @@
   "method": "share of S-1-root filings (S-1+S-1/A) containing 'artificial intelligence' per calendar quarter -> expanding robust z (min 8). Numerator: efts total (documents; mild overcount). Denominator: form.idx S-1+S-1/A. Phrase-mention != AI-centrality.",
   "min_history_quarters": 8,
   "latest_quarter_sic_split": {
-    "quarter": "2026Q3",
-    "unique_ciks": 162,
-    "tech": 37,
+    "quarter": "2026Q4",
+    "unique_ciks": 155,
+    "tech": 30,
     "nontech": 116,
     "unknown_sic": 9,
-    "nontech_share_pct": 75.8
+    "nontech_share_pct": 79.5
   },
   "series": [
     {
@@ -131,6 +131,14 @@
       "share": 0.5795,
       "share_pct": 58.0,
       "z": 2.526
+    },
+    {
+      "quarter": "2026Q4",
+      "ai_hits": 278,
+      "s1_root_filings": 454,
+      "share": 0.6123,
+      "share_pct": 61.2,
+      "z": 2.1845
     }
   ]
 }

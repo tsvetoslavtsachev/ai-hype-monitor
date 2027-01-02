@@ -2,7 +2,7 @@
  "what": "AI думите в съобщенията за резултати (ширина); третата съставка на историята",
  "decided": "Ц., 27.11.2026: „Само думите“",
  "by": "ПРОЛЕТР9",
- "built": "2026-11-27",
+ "built": "2027-01-02",
  "method": {
   "numerator": "\"artificial intelligence\" \"three months ended\"",
   "denominator": "\"three months ended\"",
@@ -12,20 +12,20 @@
  },
  "source": "SEC EDGAR full-text search (efts.sec.gov/LATEST/search-index), само броят total",
  "sample_last_quarter": {
-  "quarter": "2026Q3",
+  "quarter": "2026Q4",
   "n": 100,
   "file_type": {
-   "EX-99.1": 83,
-   "EX-99.2": 15,
-   "EX-99": 1,
-   "8-K": 1
+   "EX-99.1": 91,
+   "EX-99.2": 8,
+   "EX-99": 1
   },
   "items": {
    "9.01": 100,
-   "2.02": 94,
-   "7.01": 31,
-   "8.01": 15,
-   "5.02": 5,
+   "2.02": 96,
+   "7.01": 30,
+   "8.01": 12,
+   "5.02": 3,
+   "3.01": 1,
    "1.01": 1,
    "2.01": 1
   }
@@ -120,6 +120,12 @@
    "ai_docs": 728,
    "earnings_like_docs": 4479,
    "share": 0.1625
+  },
+  {
+   "filing_quarter": "2026Q4",
+   "ai_docs": 758,
+   "earnings_like_docs": 4328,
+   "share": 0.1751
   }
  ]
 }
